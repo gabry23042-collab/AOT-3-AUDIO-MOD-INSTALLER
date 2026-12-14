@@ -12,9 +12,8 @@ Features
 How to Use (For Players)
 
 1. Go to the Releases page on the right side of this repository.
-2. Download the latest .zip archive (which already includes ffmpeg.exe).
-3. Extract the .zip archive into a folder on your PC.
-4. Run the executable and follow the on-screen instructions to select your game directory and install your cutscene audio mod.
+2. Download the latest executable (which already includes ffmpeg.exe).
+3. Run the executable and follow the on-screen instructions to select your game directory and install your cutscene audio mod.
 
 Running from Source (For Developers)
 
