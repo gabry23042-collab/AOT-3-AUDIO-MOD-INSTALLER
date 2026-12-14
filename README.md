@@ -1,5 +1,5 @@
 
-AOT 3 Audio Mod Installer
+AOT 3 Audio Mod Installer by (https://www.nexusmods.com/profile/gb10pro)
 
 A simple and lightweight tool designed to easily install audio mods that replace or modify cutscene audio in the game.
 
